@@ -1,0 +1,3 @@
+366:        return """I understand you're {primary_pain_point} and require professional assistance with {project_type}.
+396:        return """I understand you're {primary_pain_point} and need a reliable solution for {project_type}.
+557:            content = content.replace('I understand you're', 'I understand your e-commerce business is')

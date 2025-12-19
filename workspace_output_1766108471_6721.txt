@@ -1,0 +1,20 @@
+                analysis['trend'] = 'declining'
+                analysis['warnings'].append("JSS declining - investigate recent contracts")
+            elif jss_score > previous_jss + 1:
+                analysis['trend'] = 'improving'
+        
+        return analysis
+    
+    def _analyze_response_rate(self, response_rate: float) -> Dict:
+        """
+        Analyze response rate
+        """
+        analysis = {
+            'metric': 'Response Rate',
+            'value': response_rate,
+            'healthy': True,
+            'warnings': [],
+            'trend': 'stable'
+        """
+        Analyze profile visibility
+        """

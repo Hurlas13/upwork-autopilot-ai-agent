@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/upwork_autopilot/demo.py", line 10, in <module>
+    from proposal_engine import ProposalEngine
+  File "/workspace/upwork_autopilot/proposal_engine.py", line 557
+    content = content.replace('I understand you're', 'I understand your e-commerce business is')
+                                                                                              ^
+SyntaxError: unterminated string literal (detected at line 557)

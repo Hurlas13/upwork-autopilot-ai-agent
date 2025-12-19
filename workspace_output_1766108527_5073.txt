@@ -1,0 +1,4 @@
+        print(f"Job Risk Level: {risk_assessment['risk_level']}")
+        print(f"Should Proceed: {risk_assessment['should_proceed']}")
+    
+    asyncio.run(test_monitor())

@@ -1,0 +1,5 @@
+Available methods:
+  _analyze_jss
+  _analyze_response_rate
+  _gather_health_metrics
+  check_account_health

@@ -1,0 +1,6 @@
+        # Add specific mention of client's business context
+        if 'e-commerce' in job.description.lower():
+            content = content.replace('I understand you're', 'I understand your e-commerce business is')
+        
+        # Reference specific technical requirements
+        if analysis['technical_requirements']:

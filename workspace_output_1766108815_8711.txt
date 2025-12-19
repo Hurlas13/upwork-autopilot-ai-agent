@@ -1,0 +1,11 @@
+        
+        # Generate recommendations
+        recommendations = []
+        
+            jss_health, response_health, visibility_health, policy_status, activity_analysis
+        ])
+        
+        # Create health status
+        health_status = AccountHealthStatus(
+            healthy=overall_health['healthy'],
+            jss_score=health_data.get('jss_score', 0),

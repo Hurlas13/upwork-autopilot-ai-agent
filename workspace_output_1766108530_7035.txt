@@ -1,0 +1,17 @@
+        """Assess competition-related risks"""
+        competition_level = job_data.get('competition_level', 0)
+        
+        risk_score = min(competition_level / 50, 1.0)  # Normalize to 0-1
+        
+        high_risk = competition_level > 30
+        
+        return {
+            'score': risk_score,
+            'high_risk': high_risk,
+            'mitigations': [
+                "Highlight unique value proposition",
+                "Focus on specific expertise areas",
+                "Consider competitive but sustainable pricing"
+            ] if high_risk else []
+        }
+

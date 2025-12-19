@@ -1,0 +1,160 @@
+{
+  "profile": {
+    "skills": [
+      "Artificial Intelligence",
+      "Machine Learning", 
+      "Process Automation",
+      "Workflow Design",
+      "API Integration",
+      "Chatbot Development",
+      "Custom GPT Models",
+      "Business Analysis",
+      "System Integration",
+      "Data Processing",
+      "No-Code Development",
+      "Python",
+      "JavaScript"
+    ],
+    "hourly_rate": 85,
+    "target_categories": [
+      "AI & Machine Learning",
+      "Process Automation",
+      "Chatbot Development",
+      "Workflow Design"
+    ],
+    "name": "AI Systems Expert",
+    "headline": "AI Systems Expert | Automation Specialist | Custom GPT Developer",
+    "overview": "I design AI systems that work the way humans actually work. Gypsie A.I. is the engine I use to take messy tasks, scattered processes, and overloaded workflows, then transform them into clean, automated systems that save time, reduce stress, and make operations feel effortless.\n\nI specialise in: Custom GPT models • Automation blueprints • Business workflow mapping • AI-driven content creation • Upgrading existing processes • Beginner-friendly onboarding systems\n\nEvery project begins with clarity: I extract your goal, map the logic, ask the right questions, and build a micro-step process that even a total beginner can follow.\n\nIf you want a system that runs without babysitting it, you're in the right place.\n\nMy clients typically see 70% reduction in manual work and 95% improvement in process efficiency. Let's discuss how I can transform your operations.\n\nContact me to schedule a consultation about your automation needs.",
+    "portfolio_items": [
+      {
+        "title": "AI Customer Service Chatbot",
+        "description": "Developed custom AI chatbot for e-commerce company that reduced response time by 80% and improved customer satisfaction by 35%. Integrated with existing CRM and inventory systems.",
+        "category": "Chatbot Development",
+        "technologies": ["Python", "NLP", "API Integration"],
+        "results": "80% faster response time, 35% satisfaction increase"
+      },
+      {
+        "title": "Business Process Automation System",
+        "description": "Built comprehensive automation system for consulting firm that eliminated 15 manual processes and reduced data entry errors by 95%. Saved 20+ hours per week.",
+        "category": "Process Automation",
+        "technologies": ["Zapier", "API Integration", "Workflow Design"],
+        "results": "20+ hours saved weekly, 95% error reduction"
+      },
+      {
+        "title": "Custom GPT Content Generator",
+        "description": "Created custom GPT model for marketing agency that generates on-brand content 10x faster than manual writing. Maintains brand voice across all content types.",
+        "category": "Custom GPT Models",
+        "technologies": ["GPT", "AI Training", "Content Creation"],
+        "results": "10x faster content generation, 100% brand consistency"
+      }
+    ]
+  },
+  "scanning": {
+    "interval_minutes": 15,
+    "max_jobs_per_scan": 50,
+    "min_budget": 50,
+    "max_competition": 25,
+    "target_keywords": [
+      "AI",
+      "automation", 
+      "chatbot",
+      "GPT",
+      "workflow",
+      "process automation",
+      "artificial intelligence",
+      "machine learning",
+      "API integration",
+      "business automation"
+    ],
+    "exclude_keywords": [
+      "intern",
+      "unpaid", 
+      "volunteer",
+      "student",
+      "learning project",
+      "test",
+      "sample work"
+    ]
+  },
+  "proposals": {
+    "max_daily_proposals": 10,
+    "target_response_rate": 95,
+    "auto_send": false,
+    "word_count_range": {
+      "min": 120,
+      "max": 180
+    },
+    "pricing_strategy": {
+      "competitive_multiplier": 0.85,
+      "premium_multiplier": 1.15,
+      "minimum_rate": 50,
+      "maximum_rate": 500
+    },
+    "personalization_rules": {
+      "address_pain_points_first": true,
+      "include_specific_experience": true,
+      "match_client_tone": true,
+      "clear_call_to_action": true,
+      "avoid_generic_templates": true
+    }
+  },
+  "optimization": {
+    "profile_check_hours": 24,
+    "performance_review_hours": 168,
+    "jss_threshold": 90,
+    "response_rate_threshold": 90,
+    "auto_optimize_profile": true,
+    "track_competitors": true,
+    "market_analysis_interval": 72
+  },
+  "account_safety": {
+    "max_applications_per_day": 20,
+    "max_applications_per_hour": 5,
+    "response_time_target_minutes": 120,
+    "jss_protection_mode": true,
+    "avoid_risky_clients": true,
+    "policy_compliance_checks": true
+  },
+  "communication": {
+    "auto_respond": true,
+    "response_targets": {
+      "critical": 30,
+      "high": 120,
+      "medium": 360,
+      "low": 1440
+    },
+    "follow_up_rules": {
+      "initial_inquiry": 48,
+      "proposal_sent": 72,
+      "interview_request": 24,
+      "negotiation": 12
+    },
+    "message_templates": "enabled",
+    "personalization_level": "high"
+  },
+  "reporting": {
+    "weekly_summary": true,
+    "performance_metrics": [
+      "jobs_scanned",
+      "proposals_sent", 
+      "response_rate",
+      "interview_rate",
+      "conversion_rate",
+      "jss_score",
+      "earnings"
+    ],
+    "export_formats": ["json", "csv"],
+    "alert_thresholds": {
+      "jss_drop": 5,
+      "response_rate_drop": 10,
+      "conversion_rate_drop": 5
+    }
+  },
+  "api_settings": {
+    "upwork_api_enabled": false,
+    "mock_data": true,
+    "rate_limiting": true,
+    "request_timeout": 30,
+    "retry_attempts": 3
+  }
+}

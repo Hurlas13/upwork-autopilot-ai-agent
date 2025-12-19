@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/upwork_autopilot/demo.py", line 12, in <module>
+    from account_monitor import AccountMonitor
+  File "/workspace/upwork_autopilot/account_monitor.py", line 339
+    Get current health status summary
+        ^^^^^^^
+SyntaxError: invalid syntax

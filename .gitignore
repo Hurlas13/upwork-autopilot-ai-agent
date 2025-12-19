@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+*.json
+!config.json
+!requirements.txt
+qualified_jobs.json
+proposals.json
+pending_proposals.json
+proposal_tracking.json
+performance_report_*.json
+final_report_*.json
+upwork_autopilot.log
+
+# Sensitive data
+.env
+secrets/
+credentials/
+api_keys/
+
+# Test files
+.pytest_cache/
+.coverage
+htmlcov/

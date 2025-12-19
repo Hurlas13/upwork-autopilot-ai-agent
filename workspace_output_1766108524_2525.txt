@@ -1,0 +1,11 @@
+            ] if high_risk else []
+        }
+    
+    def _assess_competition_risk(self, job_data: Dict) -> Dict:
+        """Assess competition-related risks"""
+        competition_level = job_data.get('competition_level', 0)
+        
+        risk_score = min(competition_level / 50, 1.0)  # Normalize to 0-1
+        
+        high_risk = competition_level > 30
+        

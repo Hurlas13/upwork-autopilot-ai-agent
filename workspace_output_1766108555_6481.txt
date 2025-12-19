@@ -1,0 +1,10 @@
+            'budget': '$100',
+            'client_history': {'hire_rate': 0.2, 'total_spent': 200},
+            'competition_level': 25
+        }
+        
+        risk_assessment = await monitor.assess_new_job_risks(test_job)
+        print(f"Job Risk Level: {risk_assessment['risk_level']}")
+        print(f"Should Proceed: {risk_assessment['should_proceed']}")
+    
+    asyncio.run(test_monitor())

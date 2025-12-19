@@ -1,0 +1,20 @@
+551: '        }\n'
+552: '    \n'
+553: '    def _assess_competition_risk(self, job_data: Dict) -> Dict:\n'
+554: '        """Assess competition-related risks"""\n'
+555: "        competition_level = job_data.get('competition_level', 0)\n"
+556: '        \n'
+557: '        risk_score = min(competition_level / 50, 1.0)  # Normalize to 0-1\n'
+558: '        \n'
+559: '        high_risk = competition_level > 30\n'
+560: '        \n'
+561: '        return {\n'
+562: "            'score': risk_score,\n"
+563: "            'high_risk': high_risk,\n"
+564: "            'mitigations': [\n"
+565: '                "Highlight unique value proposition",\n'
+566: '                "Focus on specific expertise areas",\n'
+567: '                "Consider competitive but sustainable pricing"\n'
+568: '            ] if high_risk else []\n'
+569: '        }\n'
+570: '\n'

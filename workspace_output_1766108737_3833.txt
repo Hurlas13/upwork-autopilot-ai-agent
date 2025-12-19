@@ -1,0 +1,1 @@
+43:        visibility_health = self._analyze_profile_visibility(health_data.get('profile_visibility', 'visible'))
