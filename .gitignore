@@ -59,3 +59,17 @@ api_keys/
 .pytest_cache/
 .coverage
 htmlcov/
+# 1. Navigate to the project
+cd /workspace/upwork_autopilot
+
+# 2. Initialize Git
+git init
+git add .
+git commit -m "🎉 Initial release: Upwork Autopilot AI Agent v1.0.0"
+
+# 3. Create repository on GitHub (do this manually at github.com/new)
+
+# 4. Connect and push (replace YOUR_USERNAME)
+git remote add origin https://github.com/hurlas13/upwork-autopilot-ai-agent.git
+git branch -M main
+git push -u origin main
