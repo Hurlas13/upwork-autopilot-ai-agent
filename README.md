@@ -421,3 +421,11 @@ pytest tests/
 ---
 
 *Built for freelancers who want to scale without the overwhelm. Your AI partner in Upwork success.*
+# Upwork Autopilot AI Agent
+
+![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Status](https://img.shields.io/badge/status-active-success.svg)
+![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)
+![GitHub Stars](https://img.shields.io/github/stars/YOUR_USERNAME/upwork-autopilot-ai-agent?style=social)
+![GitHub Forks](https://img.shields.io/github/forks/YOUR_USERNAME/upwork-autopilot-ai-agent?style=social)
